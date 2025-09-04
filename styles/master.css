@@ -1,0 +1,41 @@
+:root {
+    --backmain: linear-gradient(129deg, #ff2b2b, #ffbe6e, #ff0000);
+    --backquiz: #0c0020;
+}
+
+* {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.center-c {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.center-s {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.mark {
+    background-color: #673AB7;
+    padding: 1px 4px;
+}
+
+.red-q {
+    color: red;
+}
+
+.orange-q {
+    color: orange;
+}
+
+.green-q {
+    color: green;
+}

@@ -1,0 +1,253 @@
+main {
+    width: 100%;
+    height: 100vh;
+    background: var(--backmain);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.start h1 {
+    font-size: 40px;
+    color: #623ba6;
+}
+
+.start p {
+    color: #464646;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.start .start-btn {
+    width: 100px;
+    background: linear-gradient(30deg, #9C27B0, #009688);
+    font-size: 20px;
+    padding: 3px;
+    border-radius: 10px;
+    border: 2px solid #3d00a7;
+    cursor: pointer;
+}
+
+
+.quiz-container {
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: -100%;
+    z-index: 10;
+    background: var(--backquiz);
+    transition: 0.5s;
+}
+
+.quiz-container.active {
+    left: 0;
+}
+
+.quiz {
+    border: 2px solid #3d00a7;
+    padding: 10px;
+    max-width: 90%;
+    min-width: 50%;
+    border-radius: 5px;
+    transition: 0.5s;
+    opacity: 0;
+    width: 80%;
+}
+
+.quiz.active {
+    opacity: 1;
+}
+
+.quiz h2 {
+    background: linear-gradient(to right, transparent, #009688, transparent);
+    width: 100%;
+    text-align: center;
+    margin: 3px 0 2px 0;
+}
+
+.quiz .score {
+    width: 90%;
+    padding: 15px;
+    padding-top: 10px;
+    border-bottom: 2px solid #3d00a7;
+    margin: 5px;
+}
+
+.quiz .score .length {
+    background: #22143d;
+    width: 65%;
+    height: 18px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.quiz .score .length div {
+    height: 100%;
+    width: 0;
+    background-color: #009688;
+    border-radius: 15px;
+    transition: 0.5s;
+}
+
+.quiz .score .score-text {
+    background: #009688;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.quiz .question {
+    color: #fff;
+    font-size: 20px;
+    padding: 10px;
+    width: 100%;
+    line-height: 25px;
+    text-align: center;
+}
+
+.quiz .answers {
+    padding: 10px;
+    width: 90%;
+    border-top: 2px solid #3d00a7;
+    border-bottom: 2px solid #3d00a7;
+}
+
+.quiz .answers .answer {
+    background: #202020;
+    color: #fff;
+    margin: 5px;
+    padding: 10px;
+    width: 100%;
+    padding-left: 15px;
+    border-radius: 5px;
+    border: 1px solid #444444;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.quiz .answers .answer.correct {
+    border: 1px solid green;
+    color: green;
+}
+
+.quiz .answers .answer.wrong {
+    border: 1px solid #ff002e;
+    color: #ff002e;
+}
+
+.quiz .answers .answer:hover {
+    background: #3f3f3f;
+}
+
+.quiz .next {
+    padding: 20px 0 5px 0;
+    width: 90%;
+}
+
+.quiz .next .next-btn {
+    background: #202020;
+    padding: 5px;
+    width: 60px;
+    border: 2px solid #2f2f2f;
+    border-radius: 6px;
+    transition: 0.2s;
+    cursor: pointer;
+    color: #4f4f4f;
+    pointer-events: none;
+}
+
+.quiz .next .next-btn.active {
+    background: #3d00a7;
+    border: 2px solid #623ba6;
+    color: #fff;
+    pointer-events: auto;
+}
+
+.quiz .next .next-btn.active:hover {
+    background: #2a0074;
+}
+
+.quiz .next .q-num {
+    color: #bababa;
+}
+
+.result {
+    position: absolute;
+    left: -100%;
+    top: 50%;
+    transition: 0.3s;
+    transition: 0.5s;
+    opacity: 0;
+    transform: scale(0);
+    border: 2px solid #3d00a7;
+    padding: 23px;
+    border-radius: 8px;
+    width: 300px;
+}
+
+.result.active {
+    z-index: 11;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+}
+
+.result h2 {
+    color: #fff;
+    font-size: 33px;
+}
+
+.result .circle {
+    background: conic-gradient(#009688 0deg, #ffffff1a 0deg);
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    margin: 22px;
+    color: #fff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.result .circle div {
+    width: 130px;
+    height: 130px;
+    background: #3b00a2;
+    border-radius: 50%;
+}
+
+.result h3 {
+    color: #fff;
+    font-size: 25px;
+    margin: 1px 0 20px 0;
+}
+
+.result .buttons {
+    width: 90%;
+    padding: 10px;
+}
+
+.result .buttons button {
+    background: #009688;
+    border: 2px solid #009688;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.5s;
+    font-weight: bold;
+}
+
+.result .buttons .goto-home {
+    background: transparent;
+    color: #009688;
+}
+
+.result .buttons .goto-home:hover {
+    background: #009688;
+    color: #000;
+}
+
+.result .buttons .again:hover {
+    background: transparent;
+    color: #009688;
+}
